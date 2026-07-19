@@ -1,0 +1,53 @@
+=== analyze ===
+=== Knucklebones exact solution ===
+V(empty board, player to move) = 0.5090304
+(win prob with draws counted half, both sides optimal)
+
+First move (all columns equivalent on an empty board):
+  roll 1: place anywhere, value for mover 0.473886
+  roll 2: place anywhere, value for mover 0.495039
+  roll 3: place anywhere, value for mover 0.508011
+  roll 4: place anywhere, value for mover 0.518073
+  roll 5: place anywhere, value for mover 0.526171
+  roll 6: place anywhere, value for mover 0.533003
+
+Second move: P1 placed r1 (column 1); P2 rolls r2 and can place
+facing P1's die (col 1) or in an empty column (col 2/3):
+  r1\r2 |  1     2     3     4     5     6
+   1   |  E    F    F    F    F    F  
+   2   |  E    F    F    F    F    F  
+   3   |  E    E    F    F    F    F  
+   4   |  E    E    F    F    F    F  
+   5   |  E    E    F    F    F    F  
+   6   |  E    E    F    F    F    F  
+  (F = place facing P1's die, E = place in an empty column, = equal)
+
+=== bellman residual (3M samples) ===
+bellman residual over 3000000 sampled states: max 1.788e-7, mean 1.114e-10
+
+=== selfplay: optimal vs optimal (5M games, consistency vs V(empty)) ===
+p1=optimal p2=optimal games=5000000: p1 W 2498990 / D 92893 / L 2408117  mean outcome 0.50909 (se 0.00022)  avg plies 28.18  [16.7s]
+
+=== selfplay: optimal vs greedy / greedy vs optimal (1M each) ===
+p1=optimal p2=greedy games=1000000: p1 W 730344 / D 15860 / L 253796  mean outcome 0.73827 (se 0.00050)  avg plies 24.18  [1.6s]
+p1=greedy p2=optimal games=1000000: p1 W 258550 / D 16058 / L 725392  mean outcome 0.26658 (se 0.00050)  avg plies 23.73  [1.5s]
+
+=== selfplay: optimal vs random / random vs optimal (1M each) ===
+p1=optimal p2=random games=1000000: p1 W 832284 / D 12741 / L 154975  mean outcome 0.83865 (se 0.00050)  avg plies 21.63  [1.4s]
+p1=random p2=optimal games=1000000: p1 W 181301 / D 14184 / L 804515  mean outcome 0.18839 (se 0.00050)  avg plies 22.06  [1.4s]
+
+=== selfplay: greedy vs greedy baseline (1M) ===
+p1=greedy p2=greedy games=1000000: p1 W 503879 / D 20236 / L 475885  mean outcome 0.51400 (se 0.00050)  avg plies 22.57  [0.3s]
+
+=== sample position queries ===
+mover: 65/2/-  opponent: -/33/1  roll: 5
+  column 1 (left): value 0.581359
+  column 2 (middle): value 0.588540
+  column 3 (right): value 0.608441
+best: column 3 (right)  [state value before roll: 0.581435]
+
+mover: 44/-/12  opponent: 6/44/-  roll: 4
+  column 1 (left): value 0.422099
+  column 2 (middle): value 0.567319
+  column 3 (right): value 0.422431
+best: column 2 (middle)  [state value before roll: 0.465676]

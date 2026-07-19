@@ -1,0 +1,11 @@
+# build artifacts
+/target
+
+# solved value tables and run logs (the full-game table is 19.25 GB)
+/data
+
+# session memory (not part of the project)
+/.remember
+
+__pycache__/
+*.tmp

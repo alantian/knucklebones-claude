@@ -1,0 +1,55 @@
+solving ncols=3: 4812987894 states (19.25 GB), threads=32, tol=1e-6, init=0.5
+table ready in 8.6s
+sweep   1 dir=fwd delta=5.000e-1 V(empty)=0.5000000 sweep_s=40.5 total_s=40
+sweep   2 dir=rev delta=5.000e-1 V(empty)=0.5000000 sweep_s=40.5 total_s=81
+sweep   3 dir=fwd delta=5.000e-1 V(empty)=0.5000000 sweep_s=39.1 total_s=120
+sweep   4 dir=rev delta=4.954e-1 V(empty)=0.5000000 sweep_s=40.6 total_s=161
+sweep   5 dir=fwd delta=4.812e-1 V(empty)=0.5000000 sweep_s=40.7 total_s=201
+sweep   6 dir=rev delta=4.688e-1 V(empty)=0.5000000 sweep_s=40.2 total_s=242
+sweep   7 dir=fwd delta=4.244e-1 V(empty)=0.5000000 sweep_s=42.1 total_s=284
+sweep   8 dir=rev delta=4.195e-1 V(empty)=0.4999169 sweep_s=43.4 total_s=327
+sweep   9 dir=fwd delta=3.470e-1 V(empty)=0.4999169 sweep_s=40.1 total_s=367
+sweep  10 dir=rev delta=3.420e-1 V(empty)=0.4967884 sweep_s=40.1 total_s=407
+sweep  11 dir=fwd delta=3.319e-1 V(empty)=0.4967884 sweep_s=39.8 total_s=447
+sweep  12 dir=rev delta=3.077e-1 V(empty)=0.4966451 sweep_s=40.6 total_s=488
+sweep  13 dir=fwd delta=1.404e-1 V(empty)=0.4966451 sweep_s=40.9 total_s=529
+sweep  14 dir=rev delta=1.000e-1 V(empty)=0.5018535 sweep_s=41.1 total_s=570
+sweep  15 dir=fwd delta=4.737e-2 V(empty)=0.5018535 sweep_s=40.4 total_s=610
+sweep  16 dir=rev delta=3.893e-2 V(empty)=0.5038728 sweep_s=40.5 total_s=651
+sweep  17 dir=fwd delta=2.928e-2 V(empty)=0.5038728 sweep_s=41.7 total_s=692
+sweep  18 dir=rev delta=2.448e-2 V(empty)=0.5055430 sweep_s=45.2 total_s=737
+sweep  19 dir=fwd delta=1.865e-2 V(empty)=0.5055430 sweep_s=44.2 total_s=782
+sweep  20 dir=rev delta=1.524e-2 V(empty)=0.5067909 sweep_s=41.0 total_s=823
+sweep  21 dir=fwd delta=1.161e-2 V(empty)=0.5067909 sweep_s=40.2 total_s=863
+sweep  22 dir=rev delta=8.748e-3 V(empty)=0.5077016 sweep_s=40.5 total_s=903
+sweep  23 dir=fwd delta=6.689e-3 V(empty)=0.5077016 sweep_s=40.2 total_s=944
+sweep  24 dir=rev delta=4.778e-3 V(empty)=0.5082790 sweep_s=40.2 total_s=984
+sweep  25 dir=fwd delta=3.867e-3 V(empty)=0.5082790 sweep_s=40.2 total_s=1024
+sweep  26 dir=rev delta=2.494e-3 V(empty)=0.5086230 sweep_s=40.8 total_s=1065
+sweep  27 dir=fwd delta=2.167e-3 V(empty)=0.5086230 sweep_s=39.4 total_s=1104
+sweep  28 dir=rev delta=1.384e-3 V(empty)=0.5088171 sweep_s=41.3 total_s=1146
+sweep  29 dir=fwd delta=1.173e-3 V(empty)=0.5088171 sweep_s=42.1 total_s=1188
+sweep  30 dir=rev delta=7.611e-4 V(empty)=0.5089234 sweep_s=41.5 total_s=1229
+sweep  31 dir=fwd delta=6.259e-4 V(empty)=0.5089234 sweep_s=39.7 total_s=1269
+sweep  32 dir=rev delta=4.087e-4 V(empty)=0.5089771 sweep_s=39.8 total_s=1309
+sweep  33 dir=fwd delta=3.260e-4 V(empty)=0.5089771 sweep_s=40.1 total_s=1349
+sweep  34 dir=rev delta=2.141e-4 V(empty)=0.5090045 sweep_s=41.1 total_s=1390
+sweep  35 dir=fwd delta=1.659e-4 V(empty)=0.5090045 sweep_s=39.8 total_s=1430
+sweep  36 dir=rev delta=1.084e-4 V(empty)=0.5090181 sweep_s=41.4 total_s=1471
+sweep  37 dir=fwd delta=8.279e-5 V(empty)=0.5090181 sweep_s=40.2 total_s=1511
+sweep  38 dir=rev delta=5.409e-5 V(empty)=0.5090247 sweep_s=41.2 total_s=1553
+sweep  39 dir=fwd delta=4.071e-5 V(empty)=0.5090247 sweep_s=41.9 total_s=1594
+sweep  40 dir=rev delta=2.667e-5 V(empty)=0.5090278 sweep_s=42.6 total_s=1637
+sweep  41 dir=fwd delta=1.979e-5 V(empty)=0.5090278 sweep_s=41.1 total_s=1678
+sweep  42 dir=rev delta=1.296e-5 V(empty)=0.5090292 sweep_s=40.2 total_s=1718
+sweep  43 dir=fwd delta=9.537e-6 V(empty)=0.5090292 sweep_s=41.4 total_s=1760
+sweep  44 dir=rev delta=6.229e-6 V(empty)=0.5090299 sweep_s=42.2 total_s=1802
+checkpoint -> data/v3.f32 (5s)
+sweep  45 dir=fwd delta=4.470e-6 V(empty)=0.5090299 sweep_s=42.1 total_s=1849
+sweep  46 dir=rev delta=2.950e-6 V(empty)=0.5090302 sweep_s=42.0 total_s=1891
+sweep  47 dir=fwd delta=2.146e-6 V(empty)=0.5090302 sweep_s=40.8 total_s=1932
+sweep  48 dir=rev delta=1.401e-6 V(empty)=0.5090303 sweep_s=42.1 total_s=1974
+sweep  49 dir=fwd delta=1.013e-6 V(empty)=0.5090303 sweep_s=40.8 total_s=2014
+sweep  50 dir=rev delta=6.855e-7 V(empty)=0.5090304 sweep_s=41.9 total_s=2056
+checkpoint -> data/v3.f32 (4s) [CONVERGED]
+converged after 50 sweeps; V(empty) = 0.5090304
