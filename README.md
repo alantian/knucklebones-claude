@@ -23,8 +23,8 @@ session.
 **[REPORT.md](REPORT.md)** has the full story — the state-space
 mathematics (7×10¹¹ → 4.8×10⁹ via a destruction invariant and a
 symmetry quotient), the solver engineering (19.25 GB in-RAM table,
-34-minute solve on 32 cores), and an 8-step validation chain including
-two independent re-implementations. [RULES.md](RULES.md) documents the
+34-minute solve on a 32-core AMD Ryzen 9 9950X3D2), and an 8-step
+validation chain including two independent re-implementations. [RULES.md](RULES.md) documents the
 exact rules and their provenance; [RESULTS.md](RESULTS.md) collects the
 numbers and opening theory.
 
@@ -43,7 +43,9 @@ is 19.25 GB). Generate them yourself:
 ./target/release/kb solve --cols 1 --out data/v1.f32
 ./target/release/kb solve --cols 2 --out data/v2.f32
 
-# the full game: ~34 min on a 32-core machine, needs ~20 GB free RAM
+# the full game: needs ~20 GB free RAM; measured 34 min at ~41 s/sweep
+# on 32 cores of an AMD Ryzen 9 9950X3D2 (VM, 78 GB RAM) — the solve is
+# memory-latency bound, so time scales with cores and RAM speed
 ./target/release/kb solve --cols 3 --out data/v3.f32
 ```
 

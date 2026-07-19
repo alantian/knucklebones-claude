@@ -307,6 +307,7 @@ destruction wars. Draws occur in only 1.86% of optimal games.
                                                       # needs ~20 GB RAM
     kb tui --table data/v3.f32                        # play optimally
 
-Hardware used: 32-core Linux box, 78 GB RAM. The solve is memory-latency
-bound; fewer cores or slower RAM scale time roughly linearly. Logs of the
+Hardware used: a Linux VM with 32 cores of an AMD Ryzen 9 9950X3D2
+(1 thread/core) and 78 GB RAM. The solve is memory-latency bound; fewer
+cores or slower RAM scale time roughly linearly. Logs of the
 actual solve and evaluation runs are in `docs/`.
