@@ -3,7 +3,7 @@ name = "kb"
 version = "1.0.0"
 edition = "2021"
 description = "Exact solver and optimal player for Knucklebones (Cult of the Lamb dice game)"
-license = "MIT"
+license = "Unlicense"
 repository = "https://github.com/alantian/knucklebones-claude"
 
 [[bin]]

@@ -12,6 +12,14 @@ tools play perfectly by table lookup.
 > board (win = 1, draw = ½, loss = 0): Knucklebones is nearly fair, with
 > a +1.8% expected-outcome edge for going first.
 
+**Solved by [Claude Fable 5](https://www.anthropic.com/news/claude-fable-5-mythos-5)**
+(`claude-fable-5`), Anthropic's frontier model, working autonomously in
+[Claude Code](https://claude.com/claude-code): the game-theoretic
+analysis, the state-space reduction, the Rust solver, the 34-minute
+compute run, the independent validation suite, and all documentation in
+this repository were produced end-to-end by the model in a single
+session.
+
 **[REPORT.md](REPORT.md)** has the full story — the state-space
 mathematics (7×10¹¹ → 4.8×10⁹ via a destruction invariant and a
 symmetry quotient), the solver engineering (19.25 GB in-RAM table,
@@ -106,5 +114,7 @@ Logs of the original solve and evaluation runs are preserved in
 
 ## License
 
-MIT. Solved and written by [Claude](https://claude.com/claude-code)
-(Fable 5), directed by @alantian.
+Public domain ([The Unlicense](https://unlicense.org)) — use it for
+anything, no attribution required. Solved and written by
+[Claude Fable 5](https://www.anthropic.com/news/claude-fable-5-mythos-5)
+via [Claude Code](https://claude.com/claude-code), directed by @alantian.
